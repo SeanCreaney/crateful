@@ -36,7 +36,7 @@ Needs macOS 11 (Big Sur) or newer. Works on Apple Silicon and Intel Macs.
 | **Crate Stats**: your pace and the hours you've saved | ✓ | ✓ |
 | **Crate Find** (beta): which tracks of a Spotify, YouTube or SoundCloud playlist you already own | | ✓ |
 | **Crate Move** (beta): gather a playlist's files into one folder | | ✓ |
-| **Crate Dedupe**: compare duplicates side by side and keep the best | | ✓ |
+| **Crate Dedupe**: see every playlist each copy of a track is in, before you remove one | | ✓ |
 | **Activity**: undo your choices, trace any track's history, and get your week or month in Crateful | | ✓ |
 | | **Free** | **Thank-you for a £5+ tip** |
 
@@ -169,7 +169,9 @@ Your **Same track** and **Incorrect** choices always win over all of the above.
 
 ## Crate Dedupe <sup>PRO</sup>
 
-**Go through your duplicates one song at a time, every copy side by side**: file type, bitrate, artwork, album, cues, plays and folder, each with its own player so you can hear the difference.
+**See every playlist each copy is in, before you remove one.** rekordbox's Duplicated File Manager lists your duplicates, but doesn't tell you which playlists each copy is in.
+
+Go through your duplicates one song at a time, every copy side by side: its rekordbox and Crate Sort playlists, file type, bitrate, artwork, album, cues, plays and folder, each with its own player so you can hear the difference.
 
 - The **best copy is suggested** (your preferred file type first). **1–9** changes what you keep, **Enter** moves on.
 - It **warns you** before you lose a playlist, your cues or a Crate Sort playlist.
@@ -203,7 +205,7 @@ Your **Same track** and **Incorrect** choices always win over all of the above.
 | See how long it took and the time you saved | ✗ | ✓ |
 | Check a Spotify, YouTube or SoundCloud playlist against your collection | ✗ | ✓ <sup>PRO</sup> |
 | Gather a playlist's files into one folder, and put them back if you change your mind | ✗ | ✓ <sup>PRO</sup> |
-| Compare duplicate copies side by side and keep the best one | ✗ | ✓ <sup>PRO</sup> |
+| See every playlist each duplicate copy is in, before you remove one | ✗ | ✓ <sup>PRO</sup> |
 | Time per 100 tracks (real sessions) | ~30 min | **~5 min** |
 
 ## Keys
