@@ -162,7 +162,7 @@ Your **Same track** and **Incorrect** choices always win over all of the above.
 - A track in **more than one playlist** is moved once, never copied twice.
 - **Nothing is ever overwritten**: a different file with the same name goes into a `Duplicates` folder. Moves to another drive are copied and checked before the original is removed.
 - Run it again later and **only the new tracks move**. **Put back** undoes any move, each track back to its own folder. If a track can't go home yet (say its drive isn't plugged in), press Put back again later for the rest.
-- Every move is listed in `crate_move/your_moves.csv`, to open in Numbers or Excel: what moved, where to, when, and whether it was put back.
+- Every move is listed in `crate_move/your_moves.csv`, to open in Numbers or Excel: what moved, where to, when, and whether it was put back. A move you've put back can be hidden or deleted from the list; the csv keeps it.
 - After a newer collection `.xml`, Crate Move shows how many moved tracks rekordbox has found again.
 
 ![Crate Move: a playlist's files gathered into one folder](docs/screenshots/crate-move.gif)
@@ -171,10 +171,10 @@ Your **Same track** and **Incorrect** choices always win over all of the above.
 
 **See every playlist each copy is in, before you remove one.** rekordbox's Duplicated File Manager lists your duplicates, but doesn't tell you which playlists each copy is in.
 
-Go through your duplicates one song at a time, every copy side by side: its rekordbox and Crate Sort playlists, file type, bitrate, artwork, album, cues, plays and folder, each with its own player so you can hear the difference.
+Go through your duplicates one song at a time, every copy side by side: its rekordbox and Crate Sort playlists, file type, bitrate, artwork, album, key, BPM, plays, date added and folder, each with its own player so you can hear the difference. Each copy's **hot cues and memory cues** sit on its waveform like rekordbox's: click one to play from there.
 
 - The **best copy is suggested** (your preferred file type first). **1–9** changes what you keep, **Enter** moves on.
-- It **warns you** before you lose a playlist, your cues or a Crate Sort playlist.
+- It **warns you** before you lose a playlist, your cues or a Crate Sort playlist, and points out cues on a copy you're removing that the one you keep doesn't have.
 - **Crateful deletes nothing**: the copies to get rid of go into one playlist, `DupedTracksToDelete.m3u8`, to remove in rekordbox. Changed your mind? Undo any choice from **Crate Stats → Activity**.
 
 ![Crate Dedupe: hear each copy, keep the suggested FLAC, next](docs/screenshots/crate-dedupe.gif)
@@ -277,6 +277,7 @@ T, M and ↓ only work while no playlist is switched on. Going back to a track (
 | Space | play / pause |
 | ← → | jump 15 s (Shift: 60 s), or click a waveform |
 | Tab | the next copy at the same point (Shift+Tab: the one before) |
+| C | colour the waveforms by sound, like rekordbox (again: Crateful's colours) |
 | Esc | stop for now (the song you were on stays undecided) |
 
 </details>
