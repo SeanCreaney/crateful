@@ -365,13 +365,13 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 *Public (or unlisted) playlists from **Spotify** (playlists and albums), **YouTube** and YouTube Music, and **SoundCloud** sets. Spotify only shares the first 100 tracks of a playlist, so split a longer one or paste the rest. Lists private to your account (like Liked videos) can't be read: copy the tracks and use **Paste a list**.*
 
 **Is my library uploaded anywhere?**<br>
-*No. Crateful runs on your Mac and never sends anything about your library. It goes online to check for a new version and read a small status file from this repository (this counts how many times each app version is opened, by version number only), to read a playlist's public page when you give Crate Find a link, and, if you unlock PRO, to check your supporter code (the code and an anonymous id for your Mac, nothing else). See the [privacy policy](https://crateful-codes.dev-crateful.workers.dev/privacy).*
+*No. Crateful runs on your Mac and never sends anything about your library. It goes online to check for a new version (and download it when you press Update now), to read a small status file from this repository (this counts how many times each app version is opened, by version number only), to read a playlist's public page when you give Crate Find a link, and, if you unlock PRO, to check your supporter code (the code and an anonymous id for your Mac, nothing else). See the [privacy policy](https://crateful-codes.dev-crateful.workers.dev/privacy).*
 
 **My music lives on an external drive. Does that work?**<br>
 *Yes. Crateful plays each track from wherever the playlist says it is. Just have the drive plugged in while you sort.*
 
 **How do I update?**<br>
-*When there's a new version, a note appears in the sidebar. Download it and drag the new Crateful into Applications. Your sessions and your PRO unlock are kept (2.0 tidies your folder's names the first time it opens, after a backup).*
+*From 2.4.0, when there's a new version a note appears in the sidebar. Press **Update now**: Crateful downloads it, checks it really came from this repository, installs it and restarts. The old version goes to your Bin. Your sessions and your PRO unlock are kept.<br>On a version before 2.4.0, download 2.4.0 once and drag it into Applications, replacing the old one. After that, updates are one click. (Crateful has to be in Applications to update itself.)*
 
 **Which audio formats play?**<br>
 *MP3, WAV, AIFF, FLAC and M4A/AAC. Video files in a playlist are left out and listed in `~/Music/crateful/unplayable_tracks/`.*
