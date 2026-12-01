@@ -1,7 +1,10 @@
 {
-  "min_version": "2.0.0",
-  "message": "",
+  "min_version": "2.2.0",
+  "message": "Crateful 2.2.0 fixes a lot of bugs, so this version can't be used any more. Download 2.2.0 to keep going: your sessions, finds and settings are kept.",
   "price": 5,
-  "beta": ["crate-find", "crate-move"],
+  "beta": [
+    "crate-find",
+    "crate-move"
+  ],
   "pro": []
 }
