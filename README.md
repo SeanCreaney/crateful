@@ -324,7 +324,7 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 
 - **Music folder:** where your sessions, splits and ratings are saved (`~/Music/crateful` to start with).
 - **Where each track starts playing:** at the start, or further in (say 30%) to skip long intros.
-- **Collection .xml:** the rekordbox collection Crate Find and Crate Dedupe use, and a reminder to export a fresh one. **Backups** shows the one in use and the one before it, with what changed; every one you've given it stays zipped in `collection_backups`.
+- **Collection .xml:** the rekordbox collection Crate Find and Crate Dedupe use, and a reminder to export a fresh one. **Backups** shows the one in use and the one before it, with what changed, and lets you go back to the older one (and forward again); every one you've given it stays zipped in `collection_backups`.
 - **Preferred file type:** which copy Crate Find and Crate Dedupe pick first.
 - **Your recap** <sup>PRO</sup>: weekly, every two weeks, monthly or off.
 - **Export everything / Import:** all your Crateful data in one `.zip` (never your music), to move to another Mac or keep safe.
