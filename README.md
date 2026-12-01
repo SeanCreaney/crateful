@@ -97,7 +97,7 @@ Crateful is free, made by one developer/DJ. Tip **£5 or more** and you get the 
 2. Your **supporter code** arrives by email within a few minutes.
 3. In Crateful, click any PRO tool, open **Already have a code?**, paste it in and press **Unlock**.
 
-One code unlocks all the PRO tools on one Mac. It works offline too: Crateful checks the code online about once a week.
+One code unlocks all the PRO tools on one Mac, **for life**. It works offline too: Crateful checks the code online about once a week when it can, only to see it hasn't been replaced or moved to another Mac.
 
 > [!NOTE]
 > Crate Find and Crate Move are new in 2.0, so they're marked **beta**: there may be rough edges. Found a bug or have an idea? [Tell me in Discussions](https://github.com/SeanCreaney/crateful/discussions) or email dev.crateful@gmail.com.
@@ -164,6 +164,7 @@ Your **Same track** and **Incorrect** choices always win over all of the above.
 - Run it again later and **only the new tracks move**. **Put back** undoes any move, each track back to its own folder. If a track can't go home yet (say its drive isn't plugged in), press Put back again later for the rest.
 - Every move is listed in `crate_move/your_moves.csv`, to open in Numbers or Excel: what moved, where to, when, and whether it was put back. A move you've put back can be hidden or deleted from the list; the csv keeps it.
 - After a newer collection `.xml`, Crate Move shows how many moved tracks rekordbox has found again.
+- **Crate Dedupe's duplicates** are in **Pick a Crateful playlist** too: their files go into one folder for you to delete in Finder, with nothing to relocate.
 
 ![Crate Move: a playlist's files gathered into one folder](docs/screenshots/crate-move.gif)
 
@@ -176,6 +177,7 @@ Go through your duplicates one song at a time, every copy side by side: its reko
 - The **best copy is suggested** (your preferred file type first). **1–9** changes what you keep, **Enter** moves on.
 - It **warns you** before you lose a playlist, your cues or a Crate Sort playlist, and points out cues on a copy you're removing that the one you keep doesn't have.
 - **Crateful deletes nothing**: the copies to get rid of go into one playlist, `DupedTracksToDelete.m3u8`, to remove in rekordbox. Changed your mind? Undo any choice from **Crate Stats → Activity**.
+- **Your dedupes** keeps count: copies deduped, how many are still in rekordbox and still on your drive, and the room they take. **Move** puts their files in one folder (`crate_move/DupedFilesToDelete`) for you to delete in Finder. It asks first whether you've removed them in rekordbox: moved before, they show there as missing.
 
 ![Crate Dedupe: hear each copy, keep the suggested FLAC, next](docs/screenshots/crate-dedupe.gif)
 
@@ -298,7 +300,7 @@ Drag the `.m3u8` files from a session's `for_importing/` folder into rekordbox (
 
 Relocate is the only way that keeps your cues, beat grids and playlists: rekordbox keeps those in its own library, not in the music files, so removing the tracks and adding them again would lose them. On a big playlist, rekordbox can take a while. Crate Move shows these steps when it's done.
 
-**Duplicates:** import `crate_dedupe/for_importing/DupedTracksToDelete.m3u8`, select all its tracks and choose **Remove from Collection**. The copies you kept stay, with their cues and playlists. Removing from the collection doesn't delete the files from your drive.
+**Duplicates:** import `crate_dedupe/for_importing/DupedTracksToDelete.m3u8`, select all its tracks and choose **Remove from Collection**. The copies you kept stay, with their cues and playlists. Removing from the collection doesn't delete the files from your drive: export a fresh collection `.xml` for Crate Dedupe, then its **Move** puts those files in one folder, for you to delete in Finder.
 
 ## Where things are saved
 
@@ -322,7 +324,7 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 
 - **Music folder:** where your sessions, splits and ratings are saved (`~/Music/crateful` to start with).
 - **Where each track starts playing:** at the start, or further in (say 30%) to skip long intros.
-- **Collection .xml:** the rekordbox collection Crate Find and Crate Dedupe use, a reminder to export a fresh one, and **Backups** of every one you've given it.
+- **Collection .xml:** the rekordbox collection Crate Find and Crate Dedupe use, and a reminder to export a fresh one. **Backups** shows the one in use and the one before it, with what changed; every one you've given it stays zipped in `collection_backups`.
 - **Preferred file type:** which copy Crate Find and Crate Dedupe pick first.
 - **Your recap** <sup>PRO</sup>: weekly, every two weeks, monthly or off.
 - **Export everything / Import:** all your Crateful data in one `.zip` (never your music), to move to another Mac or keep safe.
@@ -336,10 +338,10 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 *Crate Sort, Crate Split, Crate Rate and Crate Stats' overview are free, with no limits. Crate Find, Crate Move, Crate Dedupe and Crate Stats → Activity are PRO: tip £5 or more and you get them as a thank-you. Every 3rd session, free users see a short note about PRO; supporters never do.*
 
 **How does the supporter code work?**<br>
-*Tip £5 or more in one go on [Buy Me a Coffee](https://buymeacoffee.com/seancreaney) and your code is emailed to you within a few minutes. Paste it into any PRO tool's **Already have a code?** box. Each code is single-use: it unlocks Crateful on one Mac. Questions: dev.crateful@gmail.com.*
+*Tip £5 or more in one go on [Buy Me a Coffee](https://buymeacoffee.com/seancreaney) and your code is emailed to you within a few minutes. Paste it into any PRO tool's **Already have a code?** box. Each code unlocks Crateful on one Mac, for life. Changing Mac? Reply to your code email. Questions: dev.crateful@gmail.com.*
 
 **Do I need to be online for PRO?**<br>
-*Only to unlock. After that Crateful checks the code about once a week, and keeps working offline for up to 30 days between checks.*
+*Only to unlock. Being offline never locks PRO: Crateful checks the code about once a week when it's online, only to see it hasn't been replaced by a newer one or moved to another Mac. If it has, the PRO tools say so, and what to do.*
 
 **Does it change my music or my rekordbox library?**<br>
 *Your rekordbox library: never. Nothing reaches rekordbox until you import a playlist yourself. Your music files are only read, except by **Crate Move**, which moves (or copies) a playlist's files when you ask it to, after showing you exactly what will happen. It never overwrites or deletes a file, and any move can be put back.*
@@ -357,7 +359,7 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 *No. Press **Undo** on the note that appears, or later drag it from `deleted_sort_sessions` (or `deleted_rate_sessions`) back into `sessions`. Crateful never erases anything on your Mac.*
 
 **Does Crate Dedupe delete my duplicates?**<br>
-*No. The copies you don't keep go into one playlist, `DupedTracksToDelete.m3u8`, and you remove them in rekordbox yourself.*
+*No. The copies you don't keep go into one playlist, `DupedTracksToDelete.m3u8`, and you remove them in rekordbox yourself. **Move** then puts their files in one folder, for you to delete in Finder.*
 
 **Which playlists can Crate Find read?**<br>
 *Public (or unlisted) playlists from **Spotify** (playlists and albums), **YouTube** and YouTube Music, and **SoundCloud** sets. Spotify only shares the first 100 tracks of a playlist, so split a longer one or paste the rest. Lists private to your account (like Liked videos) can't be read: copy the tracks and use **Paste a list**.*
