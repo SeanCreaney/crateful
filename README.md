@@ -371,7 +371,7 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 *Yes. Crateful plays each track from wherever the playlist says it is. Just have the drive plugged in while you sort.*
 
 **How do I update?**<br>
-*From 2.4.0, when there's a new version a note appears in the sidebar. Press **Update now**: Crateful downloads it, checks it really came from this repository, installs it and restarts. The old version goes to your Bin. Your sessions and your PRO unlock are kept.<br>On a version before 2.4.0, download 2.4.0 once and drag it into Applications, replacing the old one. After that, updates are one click. (Crateful has to be in Applications to update itself.)*
+*From 2.4.2, when there's a new version a note appears in the sidebar. Press **Update now**: Crateful downloads it, checks it really came from this repository, installs it and restarts. The old version goes to your Bin. Your sessions and your PRO unlock are kept.<br>On a version before 2.4.2, download the latest once and drag it into Applications, replacing the old one. After that, updates are one click. (Crateful has to be in Applications to update itself.)*
 
 **Which audio formats play?**<br>
 *MP3, WAV, AIFF, FLAC and M4A/AAC. Video files in a playlist are left out and listed in `~/Music/crateful/unplayable_tracks/`.*
