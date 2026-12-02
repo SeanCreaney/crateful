@@ -341,7 +341,7 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 *Tip £5 or more in one go on [Buy Me a Coffee](https://buymeacoffee.com/seancreaney) and your code is emailed to you within a few minutes. Paste it into any PRO tool's **Already have a code?** box. Each code unlocks Crateful on one Mac, for life. Changing Mac? Reply to your code email. Questions: dev.crateful@gmail.com.*
 
 **Do I need to be online for PRO?**<br>
-*Only now and then. Crateful checks your code online about once a week, and keeps working offline for up to 30 days between good checks. After that the PRO tools lock until you're online and press **Check again**. If your code has been replaced by a newer one or moved to another Mac, they say so, and what to do.*
+*Only now and then. Crateful checks your code online about once a week, and keeps working offline for up to 30 days between good checks. A week before that, a note in the sidebar tells you how many days are left, with **Check now**. After 30 days the PRO tools lock until you're online and press **Check again**. If your code has been replaced by a newer one or moved to another Mac, they say so, and what to do.*
 
 **Does it change my music or my rekordbox library?**<br>
 *Your rekordbox library: never. Nothing reaches rekordbox until you import a playlist yourself. Your music files are only read, except by **Crate Move**, which moves (or copies) a playlist's files when you ask it to, after showing you exactly what will happen. It never overwrites or deletes a file, and any move can be put back.*
