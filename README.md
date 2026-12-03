@@ -7,11 +7,12 @@ Hear a track, press a key, next. Put a track into several playlists in one press
 Free to sort, split and rate. **PRO** finds what you already own, gathers playlists into folders, clears out duplicates, shows any track's full history and sends you your week or month in Crateful.
 
 ![macOS app](https://img.shields.io/badge/macOS-app-000000?logo=apple&logoColor=white)
+![Windows app (beta)](https://img.shields.io/badge/Windows-beta-0078D4?logo=windows&logoColor=white)
 ![Apple Silicon and Intel](https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-555555)
 ![Runs locally](https://img.shields.io/badge/runs-locally-3ad0bd)
 ![Free + PRO](https://img.shields.io/badge/free-%2B%20PRO-ffb020)
 
-**[Download Crateful for Mac](https://github.com/SeanCreaney/crateful/releases/latest)**
+**[Download Crateful for Mac or Windows](https://github.com/SeanCreaney/crateful/releases/latest)**
 
 ![Sorting with one key per track, and one key for two playlists](docs/screenshots/crate-sort.gif)
 
@@ -27,6 +28,8 @@ Free to sort, split and rate. **PRO** finds what you already own, gathers playli
 4. Drop a rekordbox `.m3u8` export onto Crate Sort and start sorting. Everything saves as you go.
 
 Needs macOS 11 (Big Sur) or newer. Works on Apple Silicon and Intel Macs.
+
+**On Windows (beta):** download **Crateful-windows.zip** from the [latest release](https://github.com/SeanCreaney/crateful/releases/latest), unzip it into a folder of your own (Documents or your Desktop, not Program Files, so it can update itself) and open **Crateful.exe**. The first time, Windows may say it protected your PC: click **More info** → **Run anyway**. Needs Windows 10 or 11 (64-bit). Your sessions are kept in the `crateful` folder inside your Music folder.
 
 | | Free | PRO |
 |---|:---:|:---:|
@@ -374,7 +377,10 @@ Open **Crateful → Preferences…** in the menu bar (or press ⌘,):
 *From 2.4.2, when there's a new version a note appears in the sidebar. Press **Update now**: Crateful downloads it, checks it really came from this repository, installs it and restarts. The old version goes to your Bin. Your sessions and your PRO unlock are kept.<br>On a version before 2.4.2, download the latest once and drag it into Applications, replacing the old one. After that, updates are one click. (Crateful has to be in Applications to update itself.)*
 
 **Which audio formats play?**<br>
-*MP3, WAV, AIFF, FLAC and M4A/AAC. Video files in a playlist are left out and listed in `~/Music/crateful/unplayable_tracks/`.*
+*MP3, WAV, AIFF, FLAC and M4A/AAC. Video files in a playlist are left out and listed in `~/Music/crateful/unplayable_tracks/`. On Windows, AIFF and ALAC can't be played, so Crate Sort and Crate Rate leave them out too (Crate Split, Find, Move and Dedupe handle them as normal).*
+
+**Is there a Windows version?**<br>
+*Yes, in beta, for Windows 10 and 11: every tool, with Update now. It's new, so tell us how it goes ([Discussions](https://github.com/SeanCreaney/crateful/discussions) or Help → Report a Bug).*
 
 **Why does macOS warn me the first time I open it?**<br>
 *Crateful isn't sold through Apple, so it isn't signed with a paid Apple developer account. Use **Open Anyway** (see Get started) once. Only download it from this repository's Releases.*
