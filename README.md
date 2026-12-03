@@ -12,7 +12,9 @@ Free to sort, split and rate. **PRO** finds what you already own, gathers playli
 ![Runs locally](https://img.shields.io/badge/runs-locally-3ad0bd)
 ![Free + PRO](https://img.shields.io/badge/free-%2B%20PRO-ffb020)
 
-**[Download Crateful for Mac or Windows](https://github.com/SeanCreaney/crateful/releases/latest)**
+[![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-ffb020?style=for-the-badge&logo=apple&logoColor=black&labelColor=ffb020)](https://github.com/SeanCreaney/crateful/releases/latest/download/Crateful-mac.zip) [![Download for Windows (beta)](https://img.shields.io/badge/Download%20for%20Windows%20(beta)-2a2a2e?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/SeanCreaney/crateful/releases/latest/download/Crateful-windows.zip)
+
+<sub>Free · [all releases and what's new](https://github.com/SeanCreaney/crateful/releases/latest)</sub>
 
 ![Sorting with one key per track, and one key for two playlists](docs/screenshots/crate-sort.gif)
 
@@ -22,14 +24,14 @@ Free to sort, split and rate. **PRO** finds what you already own, gathers playli
 
 ## Get started
 
-1. Download **Crateful-mac.zip** from the [latest release](https://github.com/SeanCreaney/crateful/releases/latest) and unzip it.
+1. [Download **Crateful-mac.zip**](https://github.com/SeanCreaney/crateful/releases/latest/download/Crateful-mac.zip) and unzip it.
 2. Drag **Crateful** into your **Applications** folder.
 3. Open it. The first time, macOS says it can't check the app (it isn't from the App Store). Go to **System Settings → Privacy & Security**, scroll down, click **Open Anyway** and confirm. You only do this once.
 4. Drop a rekordbox `.m3u8` export onto Crate Sort and start sorting. Everything saves as you go.
 
 Needs macOS 11 (Big Sur) or newer. Works on Apple Silicon and Intel Macs.
 
-**On Windows (beta):** download **Crateful-windows.zip** from the [latest release](https://github.com/SeanCreaney/crateful/releases/latest), unzip it into a folder of your own (Documents or your Desktop, not Program Files, so it can update itself) and open **Crateful.exe**. The first time, Windows may say it protected your PC: click **More info** → **Run anyway**. Needs Windows 10 or 11 (64-bit). Your sessions are kept in the `crateful` folder inside your Music folder.
+**On Windows (beta):** [download **Crateful-windows.zip**](https://github.com/SeanCreaney/crateful/releases/latest/download/Crateful-windows.zip), unzip it into a folder of your own (Documents or your Desktop, not Program Files, so it can update itself) and open **Crateful.exe**. The first time, Windows may say it protected your PC: click **More info** → **Run anyway**. Needs Windows 10 or 11 (64-bit). Your sessions are kept in the `crateful` folder inside your Music folder.
 
 | | Free | PRO |
 |---|:---:|:---:|
